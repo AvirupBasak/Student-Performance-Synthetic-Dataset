@@ -17,7 +17,21 @@ This dataset is intended for educational purposes and provides an opportunity to
 
 ## 📂 Dataset File
 
-`student_performance _synthetic_dataset.csv`
+`student_performance_synthetic_dataset.csv`
+
+## 👀 Dataset Preview
+
+Here are five sample records from the dataset:
+
+| student_id | weekly_self_study_hours | attendance_percentage | class_participation | total_score | grade |
+|---:|---:|---:|---:|---:|:---:|
+| 1000000 | 18.476999 | 86.691719 | 8.129445 | 64.446103 | C |
+| 1000001 | 14.032150 | 83.784948 | 5.006574 | 47.350046 | D |
+| 1000002 | 19.533820 | 96.566253 | 6.258520 | 69.098606 | C |
+| 1000003 | 25.661209 | 87.000858 | 3.040613 | 73.185187 | B |
+| 1000004 | 13.360926 | 93.646107 | 5.380305 | 61.113349 | — |
+
+> Note: The grade field in the fifth displayed sample was blank, so it is shown as —.
 
 ## 📊 Dataset Features
 
@@ -46,6 +60,7 @@ This dataset is intended for educational purposes and provides an opportunity to
 
 ```bash
 git clone https://github.com/AvirupBasak/Student-Performance-Synthetic-Dataset.git
+cd Student-Performance-Synthetic-Dataset
 ```
 
 ### 2. Install Required Libraries
@@ -59,7 +74,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 ```python
 import pandas as pd
 
-data = pd.read_csv("student_performance _synthetic_dataset.csv")
+data = pd.read_csv("student_performance_synthetic_dataset.csv")
 
 print(data.head())
 ```
